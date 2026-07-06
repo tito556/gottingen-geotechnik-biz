@@ -1,0 +1,49 @@
+# Geotechnik — Gottingen
+
+> Geotechnical engineering services in Gottingen, Deutschland.
+
+## Services
+- [Anker](https://gottingen.geotechnik.biz/anker/)
+- [Atterberg Grenzen](https://gottingen.geotechnik.biz/atterberg-grenzen/)
+- [Aushub](https://gottingen.geotechnik.biz/aushub/)
+- [Aushub Monitoring](https://gottingen.geotechnik.biz/aushub-monitoring/)
+- [Bodenplatten](https://gottingen.geotechnik.biz/bodenplatten/)
+- [Bodenverbesserung](https://gottingen.geotechnik.biz/bodenverbesserung/)
+- [Boschungsstabilitat](https://gottingen.geotechnik.biz/boschungsstabilitat/)
+- [Cpt Versuch](https://gottingen.geotechnik.biz/cpt-versuch/)
+- [Erdbebenisolierung](https://gottingen.geotechnik.biz/erdbebenisolierung/)
+- [Flexibler Belag](https://gottingen.geotechnik.biz/flexibler-belag/)
+- [Fundamente](https://gottingen.geotechnik.biz/fundamente/)
+- [Geophysik](https://gottingen.geotechnik.biz/geophysik/)
+- [Grundungen](https://gottingen.geotechnik.biz/grundungen/)
+- [Hange](https://gottingen.geotechnik.biz/hange/)
+- [In Situ Durchlassigkeit](https://gottingen.geotechnik.biz/in-situ-durchlassigkeit/)
+- [Injektionen](https://gottingen.geotechnik.biz/injektionen/)
+- [Korngrossenanalyse](https://gottingen.geotechnik.biz/korngrossenanalyse/)
+- [Labor](https://gottingen.geotechnik.biz/labor/)
+- [Labor In Situ](https://gottingen.geotechnik.biz/labor-in-situ/)
+- [Masw](https://gottingen.geotechnik.biz/masw/)
+- [Pfahle](https://gottingen.geotechnik.biz/pfahle/)
+- [Plattendruckversuch](https://gottingen.geotechnik.biz/plattendruckversuch/)
+- [Ruttelverdichtung](https://gottingen.geotechnik.biz/ruttelverdichtung/)
+- [Schottersaulen](https://gottingen.geotechnik.biz/schottersaulen/)
+- [Schurfgruben](https://gottingen.geotechnik.biz/schurfgruben/)
+- [Seismik](https://gottingen.geotechnik.biz/seismik/)
+- [Seismische Mikrozonierung](https://gottingen.geotechnik.biz/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://gottingen.geotechnik.biz/seismische-refraktion/)
+- [Starrer Belag](https://gottingen.geotechnik.biz/starrer-belag/)
+- [Strassenbau](https://gottingen.geotechnik.biz/strassenbau/)
+- [Stutzmauern](https://gottingen.geotechnik.biz/stutzmauern/)
+- [Tiefe Aushube](https://gottingen.geotechnik.biz/tiefe-aushube/)
+- [Triaxialversuch](https://gottingen.geotechnik.biz/triaxialversuch/)
+- [Untersuchung](https://gottingen.geotechnik.biz/untersuchung/)
+- [Verflussigung](https://gottingen.geotechnik.biz/verflussigung/)
+- [Weichbodentunnel](https://gottingen.geotechnik.biz/weichbodentunnel/)
+- [Widerstand](https://gottingen.geotechnik.biz/widerstand/)
+
+## Contact
+- Website: https://gottingen.geotechnik.biz/
+
+## About
+This site provides geotechnical engineering services in Gottingen, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
